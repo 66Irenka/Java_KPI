@@ -1,0 +1,18 @@
+# Compiled Java files
+*.class
+out/
+bin/
+
+# External libraries
+lib/
+*.jar
+
+# IDE settings
+.vscode/
+
+# Generated data files
+passengers.dat
+
+# Temporary files
+*.log
+~$*
