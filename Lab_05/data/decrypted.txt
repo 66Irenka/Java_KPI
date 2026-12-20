@@ -1,0 +1,5 @@
+Java is a programming language.
+Object oriented programming is useful.
+Java supports input and output streams for working with files.
+Software development requires practice.
+Learning Java is interesting.
